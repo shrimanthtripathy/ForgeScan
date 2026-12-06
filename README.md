@@ -1,10 +1,3 @@
----
-title: ForgeScan API
-emoji: 🕵️
-sdk: docker
-app_port: 7860
----
-
 # ForgeScan API
 
 AI-based image forgery detection web app: FastAPI backend + website (`index.html`) served from the same server.
