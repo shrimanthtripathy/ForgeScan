@@ -13,16 +13,10 @@ AI-based image forgery detection web app: FastAPI backend + website (`index.html
 python -m venv venv
 venv\Scripts\activate          # Windows   (Mac/Linux: source venv/bin/activate)
 pip install -r requirements.txt
-uvicorn app:app --reload --port 7860
+uvicorn app:app --reload --port 8080
 ```
 
-Open http://localhost:7860/ for the website (API docs at /docs), or run `python test_api.py sample.jpg`.
-
-## Pick the best detector setup from your own images
-
-```bash
-python calibrate.py path/to/real_images path/to/ai_images   # 20+ images per folder
-```
+Open http://localhost:8080/ for the website (API docs at /docs), or run `python test_api.py sample.jpg`.
 
 It scores every model, tries every combining rule (each single model, mean, median, max) and threshold, ranks them by balanced accuracy (ties: fewest real photos wrongly flagged) and writes `config.json`. `app.py` loads it automatically on the next start; restart the server. Include phone selfies, screenshots, WhatsApp-compressed files and AI images from several generators, and keep a separate set of images for checking the result.
 
