@@ -1,0 +1,7 @@
+{
+  "models": [
+    "umm-maybe/AI-image-detector"
+  ],
+  "rule": "model:umm-maybe/AI-image-detector",
+  "threshold": 0.5
+}
